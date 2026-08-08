@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Sri Chaitanya School</title>
+    <link rel="shortcut icon" type="image/png" href="srichaitanya.png">
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color:#f4f6f9;
+        }
+
+        /* Header */
+        .school-header{
+    width:100%;
+    height:120px;
+    background:#00695C;
+    display:flex;
+    align-items:center;
+    padding:0 40px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+        .school-logo img{
+            width:80px;
+            height:80px;
+            border-radius:50%;
+            background:white;
+            padding:5px;
+            object-fit:cover;
+        }
+
+        .school-name{
+            margin-left:20px;
+            color:white;
+        }
+
+        .school-name h1{
+            font-size:38px;
+            font-weight:bold;
+            letter-spacing:1px;
+            margin-bottom:5px;
+        }
+
+        .school-name p{
+            font-size:18px;
+            color:#e3f2fd;
+        }
+        /* Navigation Bar */
+/* Navigation Bar */
+.navbar{
+    width:100%;
+    background:#000000;
+    box-shadow:0 3px 8px rgba(0,0,0,0.3);
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:0;
+    padding:0;
+}
+
+.navbar ul li{
+    margin:0;
+}
+
+.navbar ul li a{
+    display:block;
+    padding:18px 35px;
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:600;
+    transition:0.3s ease;
+}
+
+.navbar ul li a:hover{
+    background:#FFC107;
+    color:#000000;
+}
+/* Faculty Section */
+.faculty-section{
+    width:90%;
+    max-width:1100px;
+    margin:50px auto;
+}
+
+.faculty-section h2{
+    text-align:center;
+    font-size:40px;
+    color:#00695C;
+    margin-bottom:10px;
+}
+
+.faculty-section>p{
+    text-align:center;
+    font-size:18px;
+    color:#555;
+    margin-bottom:40px;
+}
+
+.faculty-card{
+    display:flex;
+    align-items:center;
+    background:#ffffff;
+    margin-bottom:25px;
+    border-radius:12px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+    transition:0.3s;
+}
+
+.faculty-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.18);
+}
+
+.faculty-card img{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #00695C;
+    margin-right:25px;
+}
+
+.faculty-details{
+    flex:1;
+}
+
+.faculty-details h3{
+    color:#00695C;
+    font-size:28px;
+    margin-bottom:8px;
+}
+
+.faculty-details h4{
+    color:#444;
+    margin-bottom:10px;
+    font-size:20px;
+}
+
+.faculty-details p{
+    font-size:17px;
+    color:#666;
+    line-height:1.6;
+}
+
+/* Mobile Responsive */
+@media(max-width:768px){
+    .faculty-card{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .faculty-card img{
+        margin-right:0;
+        margin-bottom:20px;
+    }
+}
+/* Map Section */
+.map-section{
+    width:100%;
+    padding:60px 40px;
+    background:#f8f9fa;
+    text-align:center;
+}
+
+.map-section h2{
+    font-size:38px;
+    color:#00695C;
+    margin-bottom:10px;
+}
+
+.map-section p{
+    font-size:18px;
+    color:#555;
+    margin-bottom:30px;
+}
+
+.map-container{
+    width:100%;
+    height:500px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.map-container iframe{
+    width:100%;
+    height:100%;
+    border:0;
+}
+/* Footer */
+.footer{
+    background:#00695C;
+    color:#ffffff;
+    margin-top:50px;
+}
+
+.footer-container{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:40px;
+    padding:50px 0;
+}
+
+.footer-about,
+.footer-links,
+.footer-contact{
+    flex:1;
+    min-width:250px;
+}
+
+.footer h2,
+.footer h3{
+    color:#FFD54F;
+    margin-bottom:20px;
+}
+
+.footer p{
+    font-size:16px;
+    line-height:1.8;
+    color:#dddddd;
+}
+
+.footer-links ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer-links ul li{
+    margin-bottom:12px;
+}
+
+.footer-links ul li a{
+    color:#dddddd;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.footer-links ul li a:hover{
+    color:#FFD54F;
+    padding-left:5px;
+}
+
+.footer-bottom{
+    background:#000000;
+    text-align:center;
+    padding:18px 10px;
+    font-size:15px;
+    border-top:1px solid rgba(255,255,255,0.15);
+}
+
+.footer-bottom p{
+    margin:0;
+    color:#cccccc;
+}
+</style>
+    </head>
+    <body>
+        <div class="school-header">
+
+        <div class="school-logo">
+            <img src="srichaitanya.png" alt="School Logo">
+        </div>
+
+        <div class="school-name">
+            <h1>Sri Chaitanya School</h1>
+            <p>Knowledge • Discipline • Excellence</p>
+        </div>
+
+    </div>
+    <nav class="navbar">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+    </ul>
+</nav>
+<<div class="faculty-section">
+
+    <h2>Our Faculty</h2>
+    <p>Meet our experienced and dedicated educators.</p>
+
+    <div class="faculty-card">
+        <img src="https://images.openai.com/static-rsc-4/BNrAXzUK5xa_4H2YjS2_03Ssy_GotU0z20eS-hl-fv4MDlCMwUFsFjud5js4Dtui6n5yLp5eZ4uLdxlcP6yWxRywDxMWYpMzLqc13jdcfeEestOq6-cE6EsCFvU9sFhrkeXBxDeE9xVf7Ro7_UmLFlvyZeQ94LXmK-7nKk1sp-Ownl0Br_d18SNhZPJUuBSH?purpose=fullsize" alt="Principal">
+        <div class="faculty-details">
+            <h3>Mr. Rajesh Kumar</h3>
+            <h4>Principal</h4>
+            <p><strong>Qualification:</strong> M.Sc., M.Ed., Ph.D.</p>
+            <p>More than 20 years of experience in academic leadership and school administration.</p>
+        </div>
+    </div>
+
+    <div class="faculty-card">
+        <img src="https://images.openai.com/static-rsc-4/iUJ-zIKXnT3D2jp1TkOJCWYUvetHxqm6OUdryAkfW7TgY1vBwkrBlHFueE19RpOk2BE1TO_m1UaXb1fY2RqpL_gxCPKG35nb_KKzQ1OAJJx4pJLs2TgeObSB67iVg4rp5OdxCSLOX4Lnf45sMsXosfswGf36PCUpCggx11RYTB4v2VKkSAmdE87dOnSwo0Ar?purpose=fullsize" alt="Mathematics Teacher">
+        <div class="faculty-details">
+            <h3>Mrs. Anjali Sharma</h3>
+            <h4>Mathematics Teacher</h4>
+            <p><strong>Qualification:</strong> M.Sc. (Mathematics), B.Ed.</p>
+            <p>Dedicated to helping students build strong analytical and problem-solving skills.</p>
+        </div>
+    </div>
+
+    <div class="faculty-card">
+        <img src="https://images.openai.com/static-rsc-4/tGPMPbrPCM256wvvJvAbVSo-g52mqnKGg0HQvTatHkuE16ca3FTZB9ywpqQPeEUumOr2jUNAdbyNtXoHTeQU4R3sCg27ol7IABNvZ7-RjvuhpliKZyigggK4wyLt3CXjT5Zv2hbOYIKuicid0Xz7AeiJBb3Y2XXuWcTSaOC_WC9HHzKe-mMWWGTQI-Z5FFnV?purpose=fullsize" alt="Science Teacher">
+        <div class="faculty-details">
+            <h3>Mr. Suresh Reddy</h3>
+            <h4>Science Teacher</h4>
+            <p><strong>Qualification:</strong> M.Sc. (Physics), B.Ed.</p>
+            <p>Passionate about practical learning and encouraging scientific curiosity.</p>
+        </div>
+    </div>
+
+    <div class="faculty-card">
+        <img src="https://images.openai.com/static-rsc-4/7av0OknNQvZgf3lhmq_Q6Xu6cXgVaier6fs-y2fwXTa8afa-uqd8a714K1RL1BgOKZZlMibWT7weLLvGCw_iQQ3ZRVC6jfBX44oOVFqi9HeUdYeMeVCaMwwmQD-ditEGYM9tv0S6199KtaY44P-F8beDGiq73_6k1jUifkqUOoR8P8w6Xfq-qYZaSYwmvXH4?purpose=fullsize" alt="English Teacher">
+        <div class="faculty-details">
+            <h3>Mrs. Priya Nair</h3>
+            <h4>English Teacher</h4>
+            <p><strong>Qualification:</strong> M.A. (English), B.Ed.</p>
+            <p>Focused on developing communication, creativity, and language proficiency.</p>
+        </div>
+    </div>
+
+</div>
+<div class="map-section">
+
+    <h2>Our Location</h2>
+    <p>Visit Sri Chaitanya School and experience a world-class learning environment.</p>
+
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7642.695451015019!2d81.09418630599974!3d16.70949300442061!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3614a614715fbb%3A0x51cfabbaf910e6ed!2sSri%20Chaitanya%20school!5e0!3m2!1sen!2sin!4v1785930050093!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+</div>
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>Sri Chaitanya School</h2>
+            <p>
+                Sri Chaitanya School is committed to providing quality education,
+                nurturing young minds, and shaping future leaders through academic
+                excellence, discipline, and innovation.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="faculty.html">Faculty</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>📍 Sri Chaitanya School</p>
+            <p>📞 +91 98765 43210</p>
+            <p>✉ info@srichaitanyaschool.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Sri Chaitanya School. All Rights Reserved.</p>
+    </div>
+
+</footer>
+    </body>
+</html>

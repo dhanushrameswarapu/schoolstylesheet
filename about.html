@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Sri Chaitanya School</title>
+    <link rel="shortcut icon" type="image/png" href="srichaitanya.png">
+    
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color:#f4f6f9;
+        }
+
+        /* Header */
+        .school-header{
+    width:100%;
+    height:120px;
+    background:#00695C;
+    display:flex;
+    align-items:center;
+    padding:0 40px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+        .school-logo img{
+            width:80px;
+            height:80px;
+            border-radius:50%;
+            background:white;
+            padding:5px;
+            object-fit:cover;
+        }
+
+        .school-name{
+            margin-left:20px;
+            color:white;
+        }
+
+        .school-name h1{
+            font-size:38px;
+            font-weight:bold;
+            letter-spacing:1px;
+            margin-bottom:5px;
+        }
+
+        .school-name p{
+            font-size:18px;
+            color:#e3f2fd;
+        }
+        /* Navigation Bar */
+/* Navigation Bar */
+.navbar{
+    width:100%;
+    background:#000000;
+    box-shadow:0 3px 8px rgba(0,0,0,0.3);
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:0;
+    padding:0;
+}
+
+.navbar ul li{
+    margin:0;
+}
+
+.navbar ul li a{
+    display:block;
+    padding:18px 35px;
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:600;
+    transition:0.3s ease;
+}
+
+.navbar ul li a:hover{
+    background:#FFC107;
+    color:#000000;
+}
+/* ================= ABOUT US SECTIONS ================= */
+
+.about-hero{
+    width:100%;
+    min-height:360px;
+    background:
+        linear-gradient(rgba(0,105,92,0.78),rgba(0,0,0,0.65)),
+        url("students.jpg") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px 20px;
+    color:white;
+}
+
+.about-hero-content{
+    max-width:850px;
+}
+
+.about-hero h1{
+    font-size:48px;
+    margin-bottom:15px;
+    letter-spacing:2px;
+}
+
+.about-hero p{
+    font-size:20px;
+    line-height:1.7;
+}
+
+
+/* Who We Are */
+
+.who-we-are{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+    padding:40px;
+    background:white;
+    border-radius:18px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.12);
+    display:flex;
+    align-items:center;
+    gap:40px;
+}
+
+.who-image{
+    width:45%;
+}
+
+.who-image img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+.who-content{
+    width:55%;
+}
+
+.who-content h2{
+    color:#00695C;
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+.who-content p{
+    color:#555;
+    font-size:17px;
+    line-height:1.8;
+}
+
+
+/* Vision and Mission */
+
+.vision-mission{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+    display:flex;
+    gap:25px;
+}
+
+.vm-box{
+    flex:1;
+    padding:35px;
+    border-radius:18px;
+    color:white;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.vm-box h2{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.vm-box p{
+    font-size:16px;
+    line-height:1.8;
+}
+
+.vision{
+    background:linear-gradient(135deg,#00695C,#00897B);
+}
+
+.mission{
+    background:linear-gradient(135deg,#263238,#37474F);
+}
+
+
+/* Our Values */
+
+.values-section{
+    width:100%;
+    padding:60px 20px;
+    background:#e0f2f1;
+    text-align:center;
+}
+
+.values-section h2{
+    color:#00695C;
+    font-size:38px;
+    margin-bottom:35px;
+}
+
+.values-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.value-box{
+    width:250px;
+    min-height:190px;
+    padding:30px 20px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.12);
+    transition:0.3s;
+}
+
+.value-box:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.18);
+}
+
+.value-box h3{
+    color:#00695C;
+    font-size:23px;
+    margin-bottom:12px;
+}
+
+.value-box p{
+    color:#555;
+    line-height:1.6;
+}
+
+
+/* Education Section */
+
+.education-section{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+    padding:45px;
+    background:linear-gradient(135deg,#ffffff,#e8f5e9);
+    border-left:7px solid #00695C;
+    border-radius:15px;
+    box-shadow:0 5px 18px rgba(0,0,0,0.1);
+}
+
+.education-section h2{
+    color:#00695C;
+    font-size:34px;
+    margin-bottom:15px;
+}
+
+.education-section p{
+    color:#555;
+    font-size:17px;
+    line-height:1.9;
+}
+
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+    .school-header{
+        height:auto;
+        padding:20px;
+    }
+
+    .school-name h1{
+        font-size:28px;
+    }
+
+    .school-name p{
+        font-size:14px;
+    }
+
+    .navbar ul{
+        flex-direction:column;
+    }
+
+    .navbar ul li{
+        width:100%;
+        text-align:center;
+    }
+
+    .about-hero h1{
+        font-size:36px;
+    }
+
+    .who-we-are{
+        flex-direction:column;
+        padding:25px;
+    }
+
+    .who-image,
+    .who-content{
+        width:100%;
+    }
+
+    .vision-mission{
+        flex-direction:column;
+    }
+}
+/* Map Section */
+.map-section{
+    width:100%;
+    padding:60px 40px;
+    background:#f8f9fa;
+    text-align:center;
+}
+
+.map-section h2{
+    font-size:38px;
+    color:#00695C;
+    margin-bottom:10px;
+}
+
+.map-section p{
+    font-size:18px;
+    color:#555;
+    margin-bottom:30px;
+}
+
+.map-container{
+    width:100%;
+    height:500px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.map-container iframe{
+    width:100%;
+    height:100%;
+    border:0;
+}
+/* Footer */
+.footer{
+    background:#00695C;
+    color:#ffffff;
+    margin-top:50px;
+}
+
+.footer-container{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:40px;
+    padding:50px 0;
+}
+
+.footer-about,
+.footer-links,
+.footer-contact{
+    flex:1;
+    min-width:250px;
+}
+
+.footer h2,
+.footer h3{
+    color:#FFD54F;
+    margin-bottom:20px;
+}
+
+.footer p{
+    font-size:16px;
+    line-height:1.8;
+    color:#dddddd;
+}
+
+.footer-links ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer-links ul li{
+    margin-bottom:12px;
+}
+
+.footer-links ul li a{
+    color:#dddddd;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.footer-links ul li a:hover{
+    color:#FFD54F;
+    padding-left:5px;
+}
+
+.footer-bottom{
+    background:#000000;
+    text-align:center;
+    padding:18px 10px;
+    font-size:15px;
+    border-top:1px solid rgba(255,255,255,0.15);
+}
+
+.footer-bottom p{
+    margin:0;
+    color:#cccccc;
+}
+</style>
+    </head>
+    <body>
+        
+    <div class="school-header">
+
+        <div class="school-logo">
+            <img src="srichaitanya.png" alt="School Logo">
+        </div>
+
+        <div class="school-name">
+            <h1>Sri Chaitanya School</h1>
+            <p>Knowledge • Discipline • Excellence</p>
+        </div>
+
+    </div>
+    <nav class="navbar">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="Admissions.html">Admissions</a></li>
+        <li><a href="contactus.html">Contact Us</a></li>
+    </ul>
+</nav>
+<!-- ABOUT HERO -->
+<div class="about-hero">
+
+    <div class="about-hero-content">
+
+        <h1>About Us</h1>
+
+        <p>
+            Welcome to Sri Chaitanya School, where education goes beyond
+            textbooks. We strive to create confident, disciplined and
+            responsible students who are prepared to face the future
+            with knowledge and excellence.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- WHO WE ARE -->
+
+<div class="who-we-are">
+
+    <div class="who-image">
+        <img src="https://d3bat55ebwjhsf.cloudfront.net/schools/cover/7068/user_tech.generated.7068%40ezyschooling.com/376a5acc-76bc-474b-b434-99e5dc242a4.png" alt="Sri Chaitanya School Students">
+    </div>
+
+    <div class="who-content">
+
+        <h2>Who We Are</h2>
+
+        <p>
+            Sri Chaitanya School is committed to providing quality
+            education in a safe, supportive and inspiring environment.
+            Our school encourages students to explore their talents,
+            develop strong academic foundations and become responsible
+            citizens.
+        </p>
+
+        <p>
+            We believe that every child has unique abilities. Through
+            dedicated teachers, modern learning methods and a strong
+            focus on discipline, we help students discover their
+            potential and achieve their goals.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- VISION AND MISSION -->
+
+<div class="vision-mission">
+
+    <div class="vm-box vision">
+
+        <h2>Our Vision</h2>
+
+        <p>
+            To nurture young minds with knowledge, confidence,
+            creativity and strong values, enabling every student
+            to become a successful and responsible member of society.
+        </p>
+
+    </div>
+
+
+    <div class="vm-box mission">
+
+        <h2>Our Mission</h2>
+
+        <p>
+            Our mission is to provide holistic education through
+            academic excellence, discipline, innovation, sports,
+            cultural activities and character development.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- OUR VALUES -->
+
+<div class="values-section">
+
+    <h2>Our Core Values</h2>
+
+    <div class="values-container">
+
+        <div class="value-box">
+
+            <h3>📚 Knowledge</h3>
+
+            <p>
+                Encouraging students to learn, explore and develop
+                a strong foundation of knowledge.
+            </p>
+
+        </div>
+
+
+        <div class="value-box">
+
+            <h3>🎯 Discipline</h3>
+
+            <p>
+                Building responsible students through discipline,
+                punctuality and positive habits.
+            </p>
+
+        </div>
+
+
+        <div class="value-box">
+
+            <h3>💡 Innovation</h3>
+
+            <p>
+                Inspiring students to think creatively and find
+                innovative solutions to challenges.
+            </p>
+
+        </div>
+
+
+        <div class="value-box">
+
+            <h3>🏆 Excellence</h3>
+
+            <p>
+                Motivating every student to give their best and
+                continuously strive for excellence.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- EDUCATION -->
+
+<div class="education-section">
+
+    <h2>Our Approach to Education</h2>
+
+    <p>
+        At Sri Chaitanya School, education is designed to develop
+        both academic abilities and life skills. From Nursery to
+        Class 10, students are provided with opportunities to learn
+        through classroom activities, practical experiences, sports,
+        cultural programs and various extracurricular activities.
+        Our goal is to create an environment where students can
+        learn with confidence and grow into capable individuals.
+    </p>
+
+</div>
+<div class="map-section">
+
+    <h2>Our Location</h2>
+    <p>Visit Sri Chaitanya School and experience a world-class learning environment.</p>
+
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7642.695451015019!2d81.09418630599974!3d16.70949300442061!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a3614a614715fbb%3A0x51cfabbaf910e6ed!2sSri%20Chaitanya%20school!5e0!3m2!1sen!2sin!4v1785930050093!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+
+</div>
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>Sri Chaitanya School</h2>
+            <p>
+                Sri Chaitanya School is committed to providing quality education,
+                nurturing young minds, and shaping future leaders through academic
+                excellence, discipline, and innovation.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="faculty.html">Faculty</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>📍 Sri Chaitanya School</p>
+            <p>📞 +91 98765 43210</p>
+            <p>✉ info@srichaitanyaschool.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Sri Chaitanya School. All Rights Reserved.</p>
+    </div>
+
+</footer>
+    </body>
+</html>
